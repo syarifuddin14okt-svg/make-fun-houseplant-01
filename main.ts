@@ -1,3 +1,4 @@
+// Fourth pass: 'Day 7' grounds the complaint in neglect, not thirst alone; line unchanged.
 // Revision note: the will/cactus/slap escalation still reads in one
 // breath; no trim needed, judged output unchanged.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
