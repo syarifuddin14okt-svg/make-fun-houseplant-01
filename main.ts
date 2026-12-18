@@ -1,3 +1,4 @@
+// Fifth pass: 'last leaf' makes the slap threat cost the plant something, which is why the closer works; kept verbatim.
 // Fourth pass: 'Day 7' grounds the complaint in neglect, not thirst alone; line unchanged.
 // Revision note: the will/cactus/slap escalation still reads in one
 // breath; no trim needed, judged output unchanged.
