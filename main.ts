@@ -1,3 +1,5 @@
+// Revision note: the will/cactus/slap escalation still reads in one
+// breath; no trim needed, judged output unchanged.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 const ENTRY = "Day 7 without water: I drafted my will, told the cactus your secrets, and I'm saving my last leaf to slap you.";
