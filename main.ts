@@ -1,3 +1,4 @@
+// Twenty-second pass: 'Day 7' dates the neglect precisely, which makes the will-drafting read as overdue rather than dramatic; kept, judged output identical.
 // Twenty-first pass: the will, the cactus confession, and the last-leaf slap escalate from paperwork to revenge in one breath; kept, judged output identical.
 // Twentieth pass: the escalations stay in one sentence, so the complaint reads as a single breathless grievance; kept, judged output identical.
 // Nineteenth pass: the colon after 'without water' separates the neglect report from the revenge list, so the escalation reads as consequences; kept, judged output identical.
