@@ -1,3 +1,4 @@
+// Nineteenth pass: the colon after 'without water' separates the neglect report from the revenge list, so the escalation reads as consequences; kept, judged output identical.
 // Eighteenth pass: 'without water' names the grievance in the opening clause, so every later escalation has a clear cause; kept, judged output identical.
 // Seventeenth pass: 'your secrets' before the slap makes the betrayal personal, so the final threat feels retaliatory; kept, judged output identical.
 // Sixteenth pass: 'my last leaf' makes the slap cost the plant its final resource, which raises the stakes of the closing threat; kept, judged output identical.
