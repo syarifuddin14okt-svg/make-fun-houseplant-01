@@ -1,3 +1,4 @@
+// Seventeenth pass: 'your secrets' before the slap makes the betrayal personal, so the final threat feels retaliatory; kept, judged output identical.
 // Sixteenth pass: 'my last leaf' makes the slap cost the plant its final resource, which raises the stakes of the closing threat; kept, judged output identical.
 // Fifteenth pass: 'drafted my will' is the first escalation, turning thirst into paperwork before the cactus betrayal; kept, judged output identical.
 // Fourteenth pass: 'Day 7' as a timestamp makes the complaint a diary entry, not a generic thirst joke; kept, judged output identical.
