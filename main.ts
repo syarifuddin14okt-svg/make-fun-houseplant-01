@@ -1,3 +1,4 @@
+// Twenty-sixth pass: the complaint opens with a day count rather than a greeting, so the neglect is documented before any threat; kept, judged output identical.
 // Twenty-fifth pass: 'without water' names the grievance in the first breath, so the will and the slap both read as consequences, not random threats; kept, judged output identical.
 // Twenty-fourth pass: addressing the owner directly as 'you' keeps the complaint personal, so each escalation accuses rather than merely describes; kept, judged output identical.
 // Twenty-third pass: the cactus is a fellow plant, so confiding in it reads as betrayal inside the household rather than gossip outside it; kept, judged output identical.
