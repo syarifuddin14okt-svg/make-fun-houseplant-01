@@ -1,3 +1,4 @@
+// Twenty-fourth pass: addressing the owner directly as 'you' keeps the complaint personal, so each escalation accuses rather than merely describes; kept, judged output identical.
 // Twenty-third pass: the cactus is a fellow plant, so confiding in it reads as betrayal inside the household rather than gossip outside it; kept, judged output identical.
 // Twenty-second pass: 'Day 7' dates the neglect precisely, which makes the will-drafting read as overdue rather than dramatic; kept, judged output identical.
 // Twenty-first pass: the will, the cactus confession, and the last-leaf slap escalate from paperwork to revenge in one breath; kept, judged output identical.
